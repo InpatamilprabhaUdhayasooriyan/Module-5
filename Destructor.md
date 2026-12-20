@@ -21,9 +21,30 @@ The program defines a class `Demo` with:
    - Create an instance of the `Demo` class.
    - Delete the object using the `del` keyword.
 ## Program
-Add code Here
+```
+class Student:
+    def __init__(self):
+        print("Constructor is called")
+
+    def display(self):
+        print("Welcome to Python")
+
+    def __del__(self):
+        print("Destructor is called")
+
+s = Student()
+s.display()
+del s
+```
 
 ## 🧪 Output
+```
+Constructor is called
+Welcome to Python
+Destructor is called
+```
+
 
 ## Result
+The Python program was successfully written to demonstrate the constructor and destructor using a simple class.
 
